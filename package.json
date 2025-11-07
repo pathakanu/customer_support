@@ -1,0 +1,13 @@
+{
+  "name": "customer_support",
+  "version": "1.0.0",
+  "main": "index.js",
+  "repository": "https://github.com/pathakanu/customer_support.git",
+  "author": "Anurag Pathak <pathak.anurag@tftus.com>",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@types/node": "^24.10.0"
+  },
+  "scripts": {}
+}
